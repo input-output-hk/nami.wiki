@@ -1,0 +1,1 @@
+This page describes the Nami Wallet Upgrade & storage migration mechanism.
