@@ -67,7 +67,7 @@ The following steps describe how to create a new migration scripts:
 
 3. Import the migration file in `/src/lib/migration.js` and add the imported migration to the `MIG_SCRIPTS` array.
 
-4. Change the app version in `package.json`
+4. Change the app version in `package.json`.
 
 5. Open the app to test your new migration. Revert the version to an older one in `package.json` to downgrade.
 
